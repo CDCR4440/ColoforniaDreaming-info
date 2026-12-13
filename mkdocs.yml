@@ -45,6 +45,8 @@ extra:
   # (HTML tag method) here if you verify by meta tag instead of DNS.
   google_site_verification: ""
   bing_site_verification: ""
+  # Cloudflare Web Analytics (cookie-less). Leave empty to keep the beacon off.
+  cloudflare_analytics_token: "6a3cda63b2cd4b268b956683304df57c"
   social:
     - icon: fontawesome/brands/x-twitter
       link: https://x.com/CDCR4440
