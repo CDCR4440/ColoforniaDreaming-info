@@ -18,6 +18,9 @@
   <meta name="twitter:description" content="{{ page_desc | e }}">
   <meta name="twitter:image" content="{{ share_image }}">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  {%- if config.extra.cloudflare_analytics_token %}
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "{{ config.extra.cloudflare_analytics_token }}"}'></script><!-- End Cloudflare Web Analytics -->
+  {%- endif %}
   {%- if config.extra.google_site_verification %}
   <meta name="google-site-verification" content="{{ config.extra.google_site_verification }}">
   {%- endif %}
